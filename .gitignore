@@ -1,0 +1,28 @@
+# Node modules (demo files)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temp files
+*.tmp
+*.temp
+*.log
+
+# Build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+
